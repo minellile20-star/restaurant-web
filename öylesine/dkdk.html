@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <!-- Mobil uyumluluk için en önemli etiket -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chef Aurelio | Gastronomi Sanatı</title>
+    
+    <!-- Google Fonts: Başlıklar için Playfair, Metinler için Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- CSS Dosyamızı bağlıyoruz -->
+    <link rel="stylesheet" href="dkjfdl.css">
+</head>
+<body>
+
+    <!-- NAVİGASYON: Üst Menü -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Chef <span>Aurelio</span></a>
+            
+            <!-- Mobil Hamburger Menü (Sadece CSS ile Checkbox Hack) -->
+            <input type="checkbox" id="nav-check">
+            <label for="nav-check" class="nav-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            
+            <ul class="nav-links">
+                <li><a href="#">Anasayfa</a></li>
+                <li><a href="#menu">Menü</a></li>
+                <li><a href="#hakkimda">Hakkımda</a></li>
+                <li><a href="#yorumlar">Yorumlar</a></li>
+                <li><a href="#" class="cta-nav">Rezervasyon</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO: Karşılama Bölümü -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Sanat Tabakta Buluşur</h1>
+            <p>Her lokmada lüksün ve sadeliğin kusursuz uyumunu keşfedin.</p>
+            <a href="#menu" class="btn-gold">Rezervasyon Yap</a>
+        </div>
+    </header>
+
+    <!-- ÖNE ÇIKANLAR: Şefin Seçimi -->
+    <section id="featured" class="section">
+        <div class="container">
+            <h2 class="section-title">Şefin Seçimi</h2>
+            <div class="grid featured-grid">
+                <!-- Kart 1 -->
+                <div class="dish-card">
+                    <div class="dish-img">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80" alt="Somon Konfi">
+                    </div>
+                    <div class="dish-info">
+                        <h3>Altın Somon Konfi</h3>
+                        <p>Narenciye sosu ve yabani kuşkonmaz eşliğinde düşük ısıda pişirilmiş Atlantik somonu.</p>
+                        <span class="price">₺1,250</span>
+                    </div>
+                </div>
+                <!-- Kart 2 -->
+                <div class="dish-card">
+                    <div class="dish-img">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Trüflü Bonfile">
+                    </div>
+                    <div class="dish-info">
+                        <h3>Trüf Soslu Madalyon</h3>
+                        <p>Meşe odununda dinlendirilmiş bonfile, siyah trüf mantarı püresi ile servis edilir.</p>
+                        <span class="price">₺1,850</span>
+                    </div>
+                </div>
+                <!-- Kart 3 -->
+                <div class="dish-card">
+                    <div class="dish-img">
+                        <img src="https://images.unsplash.com/photo-1473093226795-af9932fe5856?auto=format&fit=crop&w=800&q=80" alt="Istakoz Pasta">
+                    </div>
+                    <div class="dish-info">
+                        <h3>Safranlı Istakoz</h3>
+                        <p>Taze el yapımı tagliolini, Maine ıstakozu ve İran safranı sosuyla harmanlanmıştır.</p>
+                        <span class="price">₺2,100</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KATEGORİLER -->
+    <section id="categories" class="section bg-coffee-light">
+        <div class="container">
+            <h2 class="section-title">Menü Kategorilerimiz</h2>
+            <div class="grid category-grid">
+                <div class="category-item">
+                    <span class="icon">🥂</span>
+                    <h3>Başlangıçlar</h3>
+                    <p>Damak tadınızı uyandıracak rafine dokunuşlar.</p>
+                </div>
+                <div class="category-item">
+                    <span class="icon">🍽️</span>
+                    <h3>Ana Yemekler</h3>
+                    <p>Ustalıkla işlenmiş birinci sınıf malzemeler.</p>
+                </div>
+                <div class="category-item">
+                    <span class="icon">🍰</span>
+                    <h3>Tatlılar</h3>
+                    <p>Tatlı bir son için modern yorumlar.</p>
+                </div>
+                <div class="category-item">
+                    <span class="icon">🍷</span>
+                    <h3>Mahzen</h3>
+                    <p>Dünyanın dört bir yanından seçkin eşleşmeler.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- YORUMLAR -->
+    <section id="yorumlar" class="section">
+        <div class="container">
+            <h2 class="section-title">Misafirlerimizin Sözünden</h2>
+            <div class="grid testimonial-grid">
+                <div class="testi-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Aurelio'nun mutfağı sadece bir yemek değil, unutulmaz bir deneyim. Trüflü bonfile tek kelimeyle kusursuzdu."</p>
+                    <div class="user">
+                        <img src="https://i.pravatar.cc/150?u=a1" alt="Kullanıcı">
+                        <span>Canan S.</span>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Atmosfer ve lezzet dengesi muazzam. Sosyetenin en uğrak noktası olmayı sonuna kadar hak ediyor."</p>
+                    <div class="user">
+                        <img src="https://i.pravatar.cc/150?u=a2" alt="Kullanıcı">
+                        <span>Murat B.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-about">
+                <h3>Chef Aurelio</h3>
+                <p>Gastronomiyi sanata dönüştüren, seçkin damaklara hitap eden prestijli mutfak.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Hızlı Linkler</h4>
+                <ul>
+                    <li><a href="#">Özel Davetler</a></li>
+                    <li><a href="#">İletişim</a></li>
+                    <li><a href="#">Kariyer</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Takip Edin</h4>
+                <p>Instagram | Facebook</p>
+                <p>📞 +90 212 555 00 00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Chef Aurelio. Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
